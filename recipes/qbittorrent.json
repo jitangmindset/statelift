@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "qBittorrent.qBittorrent",
+  "displayName": "qBittorrent",
+  "version": "1.0.0",
+  "install": { "winget": "qBittorrent.qBittorrent" },
+  "detect": { "displayName": ["qBittorrent*"] },
+  "files": [
+    { "path": "%APPDATA%/qBittorrent/qBittorrent.ini", "recursive": false, "exclude": [] }
+  ],
+  "registry": []
+}

@@ -1,0 +1,7 @@
+/artifacts/
+/build/
+/.idea/
+/.vs/
+/.vscode/
+*.user
+*.state

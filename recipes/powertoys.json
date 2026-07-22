@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "Microsoft.PowerToys",
+  "displayName": "Microsoft PowerToys",
+  "version": "1.0.0",
+  "install": { "winget": "Microsoft.PowerToys" },
+  "detect": { "displayName": ["PowerToys*", "Microsoft PowerToys*"] },
+  "files": [
+    { "path": "%LOCALAPPDATA%/Microsoft/PowerToys", "recursive": true, "exclude": ["Logs/**", "Updates/**", "Cache/**", "*.log", "*telemetry*"] }
+  ],
+  "registry": []
+}

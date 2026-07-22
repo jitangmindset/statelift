@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "Audacity.Audacity",
+  "displayName": "Audacity",
+  "version": "1.0.0",
+  "install": { "winget": "Audacity.Audacity" },
+  "detect": { "displayName": ["Audacity*"] },
+  "files": [
+    { "path": "%APPDATA%/audacity", "recursive": true, "exclude": ["SessionData/**", "crashreports/**", "*.log", "*token*"] }
+  ],
+  "registry": []
+}

@@ -1,0 +1,13 @@
+<RCC>
+  <qresource prefix="/recipes">
+    <file alias="7zip.json">../recipes/7zip.json</file>
+    <file alias="audacity.json">../recipes/audacity.json</file>
+    <file alias="everything.json">../recipes/everything.json</file>
+    <file alias="notepadplusplus.json">../recipes/notepadplusplus.json</file>
+    <file alias="obs-studio.json">../recipes/obs-studio.json</file>
+    <file alias="powertoys.json">../recipes/powertoys.json</file>
+    <file alias="qbittorrent.json">../recipes/qbittorrent.json</file>
+    <file alias="sumatrapdf.json">../recipes/sumatrapdf.json</file>
+    <file alias="vlc.json">../recipes/vlc.json</file>
+  </qresource>
+</RCC>

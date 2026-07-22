@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "Notepad++.Notepad++",
+  "displayName": "Notepad++",
+  "version": "1.0.0",
+  "install": { "winget": "Notepad++.Notepad++" },
+  "detect": { "displayName": ["Notepad++*"] },
+  "files": [
+    { "path": "%APPDATA%/Notepad++", "recursive": true, "exclude": ["backup/**", "cloud/**", "plugins/Config/*token*", "*.log"] }
+  ],
+  "registry": []
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "7zip.7zip",
+  "displayName": "7-Zip",
+  "version": "1.0.0",
+  "install": { "winget": "7zip.7zip" },
+  "detect": { "displayName": ["7-Zip*"] },
+  "files": [],
+  "registry": ["HKCU\\Software\\7-Zip"]
+}

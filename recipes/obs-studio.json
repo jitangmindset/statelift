@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "OBSProject.OBSStudio",
+  "displayName": "OBS Studio",
+  "version": "1.0.0",
+  "install": { "winget": "OBSProject.OBSStudio" },
+  "detect": { "displayName": ["OBS Studio*"] },
+  "files": [
+    { "path": "%APPDATA%/obs-studio", "recursive": true, "exclude": ["logs/**", "crashes/**", "profiler_data/**", "**/service.json", "*.log"] }
+  ],
+  "registry": []
+}

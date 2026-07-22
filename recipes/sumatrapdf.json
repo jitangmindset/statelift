@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "SumatraPDF.SumatraPDF",
+  "displayName": "SumatraPDF",
+  "version": "1.0.0",
+  "install": { "winget": "SumatraPDF.SumatraPDF" },
+  "detect": { "displayName": ["SumatraPDF*"] },
+  "files": [
+    { "path": "%LOCALAPPDATA%/SumatraPDF/SumatraPDF-settings.txt", "recursive": false, "exclude": [] }
+  ],
+  "registry": []
+}

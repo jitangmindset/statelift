@@ -1,0 +1,8 @@
+StateLift uses Qt Core under the GNU Lesser General Public License v3.0.
+Qt source code and license information: https://www.qt.io/licensing/open-source-lgpl-obligations
+
+The portable package also includes GCC/MinGW runtime libraries distributed
+under their respective GCC Runtime Library Exception and project licenses.
+Corresponding license texts are included in the ThirdParty-Licenses directory.
+
+StateLift itself is licensed under the MIT License.

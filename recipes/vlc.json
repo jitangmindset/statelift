@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "VideoLAN.VLC",
+  "displayName": "VLC media player",
+  "version": "1.0.0",
+  "install": { "winget": "VideoLAN.VLC" },
+  "detect": { "displayName": ["VLC media player*"] },
+  "files": [
+    { "path": "%APPDATA%/vlc", "recursive": true, "exclude": ["art/**", "cache/**", "*.log"] }
+  ],
+  "registry": []
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "voidtools.Everything",
+  "displayName": "Everything",
+  "version": "1.0.0",
+  "install": { "winget": "voidtools.Everything" },
+  "detect": { "displayName": ["Everything*"] },
+  "files": [
+    { "path": "%APPDATA%/Everything", "recursive": true, "exclude": ["*.db", "*.log"] }
+  ],
+  "registry": ["HKCU\\Software\\voidtools"]
+}
